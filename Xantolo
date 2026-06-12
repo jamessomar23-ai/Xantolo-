@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xantolo: Más que una tradición</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: "Segoe UI", Arial, sans-serif;
+            background:#f7f3ed;
+            color:#333;
+            line-height:1.8;
+        }
+
+        header{
+            height:100vh;
+            background:linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.7)),
+                       url('https://images.unsplash.com/photo-1605379399642-870262d3d051?auto=format&fit=crop&w=1600&q=80');
+            background-size:cover;
+            background-position:center;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+            padding:20px;
+        }
+
+        header h1{
+            font-size:3.5rem;
+            margin-bottom:15px;
+            text-shadow:2px 2px 10px rgba(0,0,0,.5);
+        }
+
+        header p{
+            max-width:800px;
+            font-size:1.2rem;
+        }
+
+        nav{
+            background:#7a2d0a;
+            padding:15px;
+            position:sticky;
+            top:0;
+            z-index:1000;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+            transition:.3s;
+        }
+
+        nav a:hover{
+            color:#ffcc66;
+        }
+
+        .container{
+            width:90%;
+            max-width:1000px;
+            margin:50px auto;
+            background:white;
+            padding:40px;
+            border-radius:15px;
+            box-shadow:0 10px 30px rgba(0,0,0,.1);
+        }
+
+        h2{
+            color:#7a2d0a;
+            margin-bottom:15px;
+            border-left:6px solid #d97706;
+            padding-left:12px;
+        }
+
+        p{
+            margin-bottom:20px;
+            text-align:justify;
+        }
+
+        .frase{
+            background:#fff4d6;
+            border-left:5px solid #d97706;
+            padding:20px;
+            margin:30px 0;
+            font-size:1.2rem;
+            font-style:italic;
+            color:#6b3d00;
+        }
+
+        footer{
+            background:#2c2c2c;
+            color:#ddd;
+            text-align:center;
+            padding:25px;
+            margin-top:50px;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:20px;
+            background:#d97706;
+            color:white;
+            padding:12px 25px;
+            border-radius:30px;
+            text-decoration:none;
+            transition:.3s;
+        }
+
+        .btn:hover{
+            background:#a74d00;
+            transform:scale(1.05);
+        }
+
+        @media(max-width:768px){
+            header h1{
+                font-size:2.3rem;
+            }
+
+            header p{
+                font-size:1rem;
+            }
+
+            .container{
+                padding:25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div>
+            <h1>Xantolo: La memoria que se niega a morir</h1>
+            <p>
+                Mucho más que una celebración de Día de Muertos, Xantolo representa
+                la identidad, la lengua y la memoria viva de los pueblos de la Huasteca.
+            </p>
+            <a href="#articulo" class="btn">Leer artículo</a>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#articulo">Artículo</a>
+        <a href="#tradicion">Tradición</a>
+        <a href="#turismo">Turismo y cultura</a>
+        <a href="#reflexion">Reflexión final</a>
+    </nav>
+
+    <div class="container" id="articulo">
+
+        <h2>Una tradición viva</h2>
+
+        <p>
+            Xantolo no es el “Halloween mexicano” ni un simple pretexto para el puente
+            de noviembre. Es la forma en que la Huasteca se niega a olvidar. Durante siglos,
+            los pueblos nahuas entendieron que la muerte no es ausencia, sino visita.
+            Por eso, del 29 de octubre al 2 de noviembre, se abre simbólicamente la puerta
+            del Mictlán con arcos de cempasúchil, caminos de pétalos y el zapateado de los
+            Huehues que se burlan de la muerte para espantarle el miedo.
+        </p>
+
+        <div class="frase">
+            “Xantolo no es solo poner un altar: es la memoria de un pueblo que se niega a que sus muertos y su lengua mueran.”
+        </div>
+
+        <h2 id="turismo">Turismo y transformación</h2>
+
+        <p>
+            Esa puerta hoy tiene dos llaves: una la conservan las abuelas que rezan
+            en náhuatl frente al altar, y la otra la tiene el turismo con celular en mano.
+            Gracias a los desfiles y festividades, miles de personas conocen esta tradición
+            y generan una importante derrama económica para las comunidades de la Huasteca.
+        </p>
+
+        <p>
+            Sin embargo, el problema aparece cuando el ritual se adapta únicamente al visitante.
+            Los arcos de otate y flor natural se sustituyen por estructuras de plástico,
+            las danzas de Huehues se convierten en concursos y muchos elementos tradicionales
+            pierden el sentido espiritual que los originó.
+        </p>
+
+        <h2 id="tradicion">La pérdida del sentido comunitario</h2>
+
+        <p>
+            La crítica no es al turismo, sino a la pérdida del trabajo colectivo que
+            daba vida a la celebración. Antes, las familias y vecinos colaboraban para
+            preparar las ofrendas, moler cacao y construir los altares. Hoy, muchas
+            tradiciones se reemplazan por productos comerciales y prácticas rápidas
+            que olvidan el significado de cada elemento.
+        </p>
+
+        <p>
+            El ritmo moderno también altera el calendario ritual. La preparación del altar,
+            las fechas dedicadas a las distintas ánimas y la despedida de los difuntos
+            forman parte de una estructura espiritual que difícilmente se adapta a la
+            velocidad de la vida urbana.
+        </p>
+
+        <h2 id="reflexion">Una reflexión para el futuro</h2>
+
+        <p>
+            A pesar de los cambios, Xantolo sigue siendo una trinchera cultural.
+            En muchas comunidades, los rezos continúan en náhuatl y los jóvenes
+            regresan a casa durante estas fechas porque, como se dice en la Huasteca,
+            “los muertos te jalan”.
+        </p>
+
+        <p>
+            El verdadero desafío no es conservar esta tradición en un museo, sino
+            mantener vivo su significado. Antes de compartir una fotografía o asistir
+            a un festival, vale la pena preguntarse:
+        </p>
+
+        <div class="frase">
+            “¿Esto lo hago por mi abuelo que ya no está… o por los likes?”
+        </div>
+
+        <p>
+            En esa respuesta se decide si Xantolo sigue siendo una celebración viva
+            o simplemente una escenografía iluminada para la mirada del visitante.
+        </p>
+
+    </div>
+
+    <footer>
+        <p><strong>Xantolo: Cultura, memoria e identidad.</strong></p>
+        <p>Diseño web inspirado en las tradiciones de la Huasteca.</p>
+    </footer>
+
+</body>
+</html>
